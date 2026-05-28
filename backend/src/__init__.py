@@ -1,0 +1,2 @@
+# backend/src/__init__.py
+# Makes 'src' a Python package so modules can be imported as: from src.config import config
